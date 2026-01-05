@@ -1,3 +1,6 @@
+# CLUB LISTINGS DOCUMENT: https://docs.google.com/document/d/105VjV0r6-wcKs6mDZPyEZavYdG7rQmr4Q-geQTaH7BQ/edit?usp=sharing
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
